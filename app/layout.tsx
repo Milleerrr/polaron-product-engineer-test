@@ -1,5 +1,5 @@
 import "./globals.css";
-import Navigation from "./components/Navigation";
+import Navigation from "@/components/Navigation";
 import { Geist, Geist_Mono } from "next/font/google";
 
 import type { Metadata } from "next";
