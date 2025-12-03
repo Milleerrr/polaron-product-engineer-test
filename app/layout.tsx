@@ -1,5 +1,4 @@
 import "./globals.css";
-import Navigation from "@/components/Navigation";
 import { Geist, Geist_Mono } from "next/font/google";
 
 import type { Metadata } from "next";
@@ -30,7 +29,6 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         <div className="min-h-screen bg-gray-50">
-          <Navigation />
           {children}
         </div>
       </body>
